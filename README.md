@@ -4,7 +4,7 @@
 
 ### Software Developer · Computer Science Student
 
-I don't start with code — I start with your problem. Then I build the .NET back-end that solves it, cleanly and securely.
+I don't start with code — I start with the problem. Then I build the .NET back-end that solves it, cleanly and securely.
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Eng-noureldin)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/noureldin-mahmoud-cs/)
